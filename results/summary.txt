@@ -1,0 +1,27 @@
+Near-field HMIMO + BD-RIS + RSMA, feasible designs
+f_c = 28.0 GHz, lambda = 0.010707 m, spacing = lambda/2
+Bandwidth = 0.18 MHz
+HMIMO = 16 x 16, feeds = 8, users = 4
+Operating noise = 2.355729e+00 W
+Set so one no-RIS user at 15 W, with no interference, has SNR = 10 dB
+Thermal kTB = 7.206988e-16 W is not the operating noise
+eta = 1, feed attenuation alpha = 0, feed wavenumber beta = 0
+eta, alpha, beta, and the noise variance are not numeric in the manuscript table.
+Rates below are this solver's rates, not the manuscript figures.
+A diagonal matrix is also a feasible group-connected and fully-connected matrix.
+
+Sum-rate (Mbit/s) versus Pmax at L = 8 x 8
+Pmax_W,No RIS,Diagonal RIS (single-connected),Group-connected BD-RIS,Fully-connected BD-RIS,common_fraction
+1,0.145306,0.195132,0.195132,0.211723,0.00
+3,0.338684,0.378860,0.378860,0.408535,0.00
+5,0.463484,0.482325,0.482325,0.510093,0.00
+7,0.551531,0.558364,0.558510,0.574100,0.00
+10,0.644368,0.645330,0.655392,0.655392,0.00
+12,0.689998,0.691943,0.703429,0.703429,0.00
+15,0.743032,0.748884,0.759643,0.759643,0.00
+
+Sum-rate (Mbit/s) versus RIS side length at Pmax = 15 W
+side,No RIS,Diagonal RIS (single-connected),Group-connected BD-RIS,Fully-connected BD-RIS
+4,0.743032,0.770951,0.770951,0.770951
+6,0.743032,0.769072,0.769072,0.769072
+8,0.743032,0.748884,0.748884,0.753798
